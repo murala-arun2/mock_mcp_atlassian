@@ -1,0 +1,137 @@
+{
+	"info": {
+		"_postman_id": "0f66f84e-dd28-4428-a6ed-c20026675972",
+		"name": "mock_atlassian_mcp",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47289780",
+		"_collection_link": "https://murala-arun3-2093999.postman.co/workspace/Arun-M's-Workspace~0ec74225-1563-4235-8e26-659af6b30314/collection/47289780-0f66f84e-dd28-4428-a6ed-c20026675972?action=share&source=collection_link&creator=47289780"
+	},
+	"item": [
+		{
+			"name": "server status",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:9000/mcp",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"mcp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "list_tools",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"jsonrpc\": \"2.0\",\r\n  \"id\": \"1\",\r\n  \"method\": \"list_tools\",\r\n  \"params\": {}\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:9000/mcp",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"mcp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "jira_get_issue",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"jsonrpc\": \"2.0\",\r\n  \"id\": \"4\",\r\n  \"method\": \"jira_get_issue\",\r\n  \"params\": { \"issue_key\": \"SUP-101\" }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:9000/mcp",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"mcp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "jira_search",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"jsonrpc\": \"2.0\",\r\n    \"id\": \"4\",\r\n    \"method\": \"jira_search\",\r\n    \"params\": {\r\n        \"jql\": \"test jql\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:9000/mcp",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"mcp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "confluence_search",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"jsonrpc\": \"2.0\",\r\n    \"id\": \"4\",\r\n    \"method\": \"confluence_search\",\r\n    \"params\": {\r\n        \"query\": \"test query\"\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:9000/mcp",
+					"host": [
+						"localhost"
+					],
+					"port": "9000",
+					"path": [
+						"mcp"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
